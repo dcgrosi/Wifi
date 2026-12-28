@@ -1,11 +1,17 @@
 # Wifi
 
-GroTeck WiFi-/Netzwerk-Dokumentation und Konfiguration.
+**GroTeck Netzwerk-Konfiguration** – WiFi-Setup, Router-Konfiguration und Dokumentation für GroTeck-Standorte.
 
 Von Dennis C. Großer · GroTeck
 
+## Register
+
+| Bereich | Inhalt |
+|---|---|
+| WLAN-Setup | SSID, Passwort-Policy, Gäste-Netz |
+| Router | Portweiterleitung, Firewall-Regeln |
+| Dokumentation | Netzwerkplan, Geräte-Liste |
+
 ## Verwandte Projekte
-- [GroTeckMathe](https://github.com/dcgrosi/GroTeckMathe) – Mathematik mit Lean-Beweisen
-- [Denki](https://github.com/dcgrosi/Denki) – Forschung lokale KI
-- [LunaApp](https://github.com/dcgrosi/LunaApp) – Luna v4 fürs Handy
-- [Denki-App](https://github.com/dcgrosi/Denki-App) – Windows + Android App
+- [GroTeck](https://github.com/dcgrosi/GroTeck) – Betrieb
+- [Gro](https://github.com/dcgrosi/Gro) – Grundsystem
