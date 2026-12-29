@@ -15,8 +15,8 @@ Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009
 | Dokumentation | Netzwerkplan, Geräte-Liste |
 
 ## Verwandte Projekte
-- [GroTeck](https://github.com/dcgrosi/GroTeck) – Betrieb
-- [Gro](https://github.com/dcgrosi/Gro) – Grundsystem
+- [GroTeck Hausservice](https://groteck.de/) – Betrieb
+- [Öffentliche Projektübersicht](https://github.com/dcgrosi/dcgrosi/blob/main/Projekte.md) – Grundsystem und Praxisbeispiele
 
 Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
 
