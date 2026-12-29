@@ -1,5 +1,7 @@
 # Wifi
 
+**Herkunft:** Diese Netzwerk-Konfiguration gehört zum GroTeck-Projektweg und dient dem GroTeck-Hausmeisterservice als betrieblichem Ausgangspunkt. Sie ist eine daraus hervorgegangene Betriebsgrundlage, kein unabhängiger Ursprung.
+
 **GroTeck Netzwerk-Konfiguration** – WiFi-Setup, Router-Konfiguration und Dokumentation für GroTeck-Standorte.
 
 Von Dennis C. Großer · GroTeck
