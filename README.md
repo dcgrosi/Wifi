@@ -2,7 +2,7 @@
 
 **Herkunft:** Diese Netzwerk-Konfiguration gehört zum GroTeck-Projektweg und dient dem GroTeck-Hausmeisterservice als betrieblichem Ausgangspunkt. Sie ist eine daraus hervorgegangene Betriebsgrundlage, kein unabhängiger Ursprung.
 
-**GroTeck Netzwerk-Konfiguration** – WiFi-Setup, Router-Konfiguration und Dokumentation für GroTeck-Standorte.
+**GroTeck Netzwerk-Konfiguration** – WLAN-Einrichtung, Router-Konfiguration und Dokumentation für GroTeck-Standorte.
 
 Von Dennis C. Großer · GroTeck
 
@@ -15,7 +15,7 @@ Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009
 
 | Bereich | Inhalt |
 |---|---|
-| WLAN-Setup | SSID, Passwort-Policy, Gäste-Netz |
+| WLAN-Einrichtung | SSID, Passwortrichtlinie, Gastnetz |
 | Router | Portweiterleitung, Firewall-Regeln |
 | Dokumentation | Netzwerkplan, Geräte-Liste |
 
