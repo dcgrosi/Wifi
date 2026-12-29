@@ -4,6 +4,8 @@
 
 Von Dennis C. Großer · GroTeck
 
+Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
 ## Register
 
 | Bereich | Inhalt |
@@ -15,3 +17,7 @@ Von Dennis C. Großer · GroTeck
 ## Verwandte Projekte
 - [GroTeck](https://github.com/dcgrosi/GroTeck) – Betrieb
 - [Gro](https://github.com/dcgrosi/Gro) – Grundsystem
+
+Persönliche Forscherkennung: [ORCID 0009-0001-0727-9505](https://orcid.org/0009-0001-0727-9505).
+
+29.12.2026	ORCID-Zuordnung ergänzt; Originalinhalt erhalten	Navi	GroTeck	Wifi
