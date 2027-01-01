@@ -24,3 +24,12 @@ Für allgemeine, geprüfte und freigegebene WLAN-Unterlagen und künftig geeigne
 Die Originaldokumentation bleibt erreichbar. Dieser Zettel ist eine Navigationsansicht, keine neue Fachabnahme, Berechtigungsänderung oder Produktivfreigabe.
 
 31.12.2026	Modulare Navigation; Original erhalten	Navi (KI-Unterstützung)	GroTeck	Wifi
+
+
+## Herkunft und Beiträge – Nachtrag 01.01.2027
+
+- **Eigener Ursprung:** GroTeck-Netzwerkdokumentation von Dennis Christian Großer für den eigenen [Hausmeisterservice](https://groteck.de/) als betrieblichen Ausgangspunkt. [Historische Projektbeschreibung](https://github.com/dcgrosi/Wifi/blob/7fa521a9aaf3d4908ff2ccbd70598a3065737d6b/README.md).
+- **Abgrenzung:** WLAN, Router, Firewall und Netzwerkplan sind allgemeine technische Bausteine, nicht von GroTeck erfunden. Der öffentliche Bestand dokumentiert das eigene Konzept, kein fertiges Netzwerkprodukt. Fremdprogramme, Firmware und Herstellerunterlagen werden erst bei konkretem belegtem Einsatz einzeln zugerechnet; keine vertraulichen Konfigurationsdaten.
+- [MIT-Lizenz](LICENSE) des Repositorys; getrennte Rechte Dritter bleiben bestehen.
+
+01.01.2027 · GT-HERKUNFT-54-0101 · Dennis Christian Großer · dokumentarischer Nachtrag mit KI-Unterstützung; vorherige Fassung unverändert erhalten.
